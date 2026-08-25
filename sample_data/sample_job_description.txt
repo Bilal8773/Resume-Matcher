@@ -1,0 +1,27 @@
+Job Title: Entry-Level AI/ML Engineer
+
+We are looking for a motivated AI/ML Engineer to join our applied AI team. You will build
+and deploy machine learning models that power real product features, working closely with
+backend and product teams.
+
+Responsibilities:
+- Design, train, and evaluate machine learning and deep learning models using Python
+- Build NLP pipelines for text classification, retrieval, and question answering
+- Work with computer vision models for image classification and object detection
+- Use PyTorch or TensorFlow for model development and fine-tuning
+- Build and maintain data pipelines using Pandas and NumPy
+- Deploy models as REST APIs using Flask or FastAPI
+- Use Docker and basic AWS services for deployment
+- Collaborate using Git/GitHub and participate in code reviews
+- Communicate findings clearly to both technical and non-technical stakeholders
+
+Requirements:
+- Bachelor's degree in Computer Science or related field
+- Strong Python programming skills
+- Experience with scikit-learn, PyTorch or TensorFlow
+- Understanding of NLP fundamentals (embeddings, transformers)
+- Familiarity with SQL and relational databases
+- Experience with version control (Git)
+- Strong problem-solving and communication skills
+- Bonus: experience with LangChain, vector databases, or RAG systems
+- Bonus: experience with Docker and cloud platforms (AWS/GCP)

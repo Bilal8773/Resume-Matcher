@@ -1,0 +1,23 @@
+Bilal Ahmed
+bilal.ahmed@example.com | +92 300 1234567 | linkedin.com/in/bilalahmed | github.com/bilalahmed
+
+SUMMARY
+Recent Computer Science graduate specializing in AI, with hands-on project experience in
+machine learning, NLP, and computer vision.
+
+SKILLS
+Python, SQL, Machine Learning, Deep Learning, NLP, Computer Vision, Scikit-learn, OpenCV,
+Pandas, NumPy, Git, Flask
+
+PROJECTS
+Multimodal Personal Knowledge Engine
+- Built a local-first retrieval platform supporting text, image, and document search
+- Implemented FAISS, SentenceTransformers, CLIP, BM25, and a cross-encoder reranker
+- Delivered as a fully tested and documented package
+
+Mirror Fighter — Webcam Motion Controller
+- Built a webcam-based body motion controller for browser games using MediaPipe pose detection
+- Iterated on detection accuracy and shipped a polished user interface
+
+EDUCATION
+BS Computer Science (Artificial Intelligence)

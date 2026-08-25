@@ -1,0 +1,10 @@
+{
+  "Programming Languages": ["python", "java", "javascript", "typescript", "c++", "c#", "go", "rust", "php", "ruby", "swift", "kotlin", "r", "scala", "matlab", "sql", "bash", "shell scripting"],
+  "AI / Machine Learning": ["machine learning", "deep learning", "neural networks", "nlp", "natural language processing", "computer vision", "reinforcement learning", "generative ai", "llm", "large language models", "transformers", "pytorch", "tensorflow", "keras", "scikit-learn", "sklearn", "opencv", "hugging face", "langchain", "rag", "retrieval augmented generation", "prompt engineering", "fine-tuning", "mlops", "feature engineering", "model deployment", "xgboost", "random forest", "gradient boosting"],
+  "Data": ["data analysis", "data science", "data engineering", "pandas", "numpy", "data visualization", "matplotlib", "seaborn", "power bi", "tableau", "etl", "data pipeline", "big data", "spark", "hadoop", "airflow", "data warehousing", "statistics", "a/b testing"],
+  "Web Development": ["react", "angular", "vue", "next.js", "node.js", "express", "django", "flask", "fastapi", "html", "css", "rest api", "graphql", "web development", "frontend", "backend", "full stack"],
+  "Cloud & DevOps": ["aws", "azure", "gcp", "google cloud", "docker", "kubernetes", "ci/cd", "jenkins", "terraform", "devops", "microservices", "serverless", "cloud computing", "linux"],
+  "Databases": ["mysql", "postgresql", "mongodb", "redis", "sqlite", "database design", "nosql", "elasticsearch", "vector database", "faiss", "pinecone"],
+  "Tools & Practices": ["git", "github", "agile", "scrum", "jira", "unit testing", "test driven development", "tdd", "system design", "object oriented programming", "oop", "api design", "debugging", "code review"],
+  "Soft Skills": ["communication", "leadership", "teamwork", "problem solving", "collaboration", "project management", "time management", "critical thinking", "presentation", "stakeholder management", "mentoring", "adaptability"]
+}
